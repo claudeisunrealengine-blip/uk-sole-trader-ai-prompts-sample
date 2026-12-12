@@ -1,6 +1,10 @@
 # UK Sole Trader AI Prompt Pack: free sample (8 of 58 prompts)
 
+General information only, not legal, tax or financial advice. Check current rules at https://www.gov.uk.
+
 General information and drafting aids only. Not tax, legal or financial advice. Always check current rules on GOV.UK and with a qualified accountant or solicitor before acting. Do not paste client personal data, UTRs or bank details into an AI tool.
+
+Full pack of 58 prompts (free, CC0): https://github.com/claudeisunrealengine-blip/uk-sole-trader-ai-prompt-pack/releases/tag/v1.0.1
 
 ## Invoicing and getting paid
 

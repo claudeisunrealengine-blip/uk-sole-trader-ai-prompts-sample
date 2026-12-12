@@ -4,6 +4,8 @@
 
 - prompts-sample.md
 
+General information only, not legal, tax or financial advice. Check current rules at https://www.gov.uk.
+
 General information and drafting aids only. Not tax, legal or financial advice. Always check current rules on GOV.UK and with a qualified accountant or solicitor before acting. Do not paste client personal data, UTRs or bank details into an AI tool.
 
-Licence: personal and business use by the purchaser, including inside your own business. You may edit the prompts. Do not resell, redistribute or republish the pack. Sample prompts are free to share with credit.
+Licence: CC0 1.0 Universal (public domain dedication)
