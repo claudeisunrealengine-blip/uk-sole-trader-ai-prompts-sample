@@ -2,9 +2,7 @@
 
 General information only, not legal, tax or financial advice. Check current rules at https://www.gov.uk.
 
-General information and drafting aids only. Not tax, legal or financial advice. Always check current rules on GOV.UK and with a qualified accountant or solicitor before acting. Do not paste client personal data, UTRs or bank details into an AI tool.
-
-Full pack of 58 prompts (free, CC0): https://github.com/claudeisunrealengine-blip/uk-sole-trader-ai-prompt-pack/releases/tag/v1.0.1
+Extra guidance: General information and drafting aids only. Not tax, legal or financial advice. Always check current rules on GOV.UK and with a qualified accountant or solicitor before acting. Do not paste client personal data, UTRs or bank details into an AI tool.
 
 ## Invoicing and getting paid
 
@@ -65,3 +63,5 @@ Create a clear quote template for [TRADE]: job summary, itemised costs, what is 
 ```text
 I want to earn £[TARGET] a year, work about [N] billable hours a week, and expect about [EXPENSES] in business costs. Work out a rough hourly or day rate, show the maths step by step, and list what I might be forgetting (holidays, sick days, admin time, pension, tax). Rough guidance only.
 ```
+
+Want all 58? The full pack is free: https://github.com/claudeisunrealengine-blip/uk-sole-trader-ai-prompt-pack (Release v1.0.2).
